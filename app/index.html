@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Anatomical Terminology · Dr. Garcia</title>
+    <meta
+      name="description"
+      content="How can you describe the same location from two different viewpoints?"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="assets/lsc-brand.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="assets/lsc-accessibility.js"
+      data-storage-key="dr-garcia-anatomical-terminology-a11y-v1"
+    ></script>
+    <script defer src="data.js"></script>
+    <script defer src="study.js"></script>
+  </head>
+  <body class="lsc-product">
+    <a class="lsc-skip" href="#journey">Skip to animation</a>
+    <header>
+      <div class="wrap row">
+        <img src="mark.svg" width="54" height="54" alt="" />
+        <div class="grow">
+          <p class="eyebrow">
+            <a href="https://dr-garcia-intro-to-ap.netlify.app/">Chapter 01 home</a> &nbsp; / &nbsp; BIOL 2401</p>
+          <h1>Anatomical Terminology</h1>
+        </div>
+        <button id="script" class="plain" aria-haspopup="dialog">
+          Transcript
+        </button>
+        <button id="keys" class="plain" aria-haspopup="dialog">
+          Shortcuts
+        </button>
+        <button data-lsc-a11y-open hidden aria-haspopup="dialog">
+          Accessibility
+        </button>
+      </div>
+      <nav class="wrap lesson-nav" aria-label="Chapter 1 lessons"><a href="https://dr-garcia-human-levels-of-organization.netlify.app/">Levels of Organization</a>
+<a href="https://dr-garcia-homeostasis-and-mechanisms.netlify.app/">Homeostasis</a>
+<a href="https://dr-garcia-organ-systems-structure-and-functions.netlify.app/">Organ Systems</a>
+<span aria-current="page">Anatomical Terminology</span></nav>
+    </header>
+    <main class="wrap" id="journey" tabindex="-1">
+      <div class="layout">
+        <section class="viewer" aria-label="Narrated journey">
+          <video
+            id="film"
+            controls
+            playsinline
+            preload="metadata"
+            poster="media/cover.jpg"
+            aria-label="Anatomical Terminology, narrated in English"
+            src="media/lesson.mp4"
+          >
+            <track
+              kind="captions"
+              srclang="en"
+              label="English"
+              src="media/English.vtt"
+            />
+          </video>
+          <div id="still" hidden>
+            <img alt="" /><audio
+              id="listen"
+              controls
+              preload="none"
+              src="media/lesson.mp4"
+              aria-label="Listen with chapter stills"
+            ></audio>
+          </div>
+          <div class="bar row">
+            <button id="watch" class="primary">Play journey</button>
+            <label
+              >Speed
+              <select id="rate" aria-label="Playback speed">
+                <option>0.5×</option>
+                <option>0.75×</option>
+                <option selected>1×</option>
+                <option>1.25×</option>
+                <option>1.5×</option>
+                <option>2×</option>
+              </select></label
+            >
+            <button id="cc" aria-pressed="false" aria-label="English captions">
+              CC
+            </button>
+            <button id="motion" class="plain" aria-pressed="false">
+              Still frames
+            </button>
+          </div>
+          <div class="live">
+            <p class="eyebrow" id="where">Anatomical position</p>
+            <p id="words">
+              How can you describe the same location from two different viewpoints?
+            </p>
+          </div>
+        </section>
+        <nav aria-label="Journey chapters" class="rail">
+          <div class="row">
+            <h2 class="grow">Chapters</h2>
+            <span class="duration">03:56</span>
+          </div>
+          <div id="chapters"></div>
+        </nav>
+      </div>
+      <noscript
+        ><p>
+          Use the video controls to play.
+          <a href="transcript.txt">Read the full transcript</a>. Interactive
+          activities require JavaScript.
+        </p></noscript
+      >
+      <section class="lab" aria-label="Study activities">
+        <div class="modes row">
+          <button aria-pressed="true" data-view="compare">
+            Locate a structure
+          </button>
+          <button aria-pressed="false" data-view="match">Match terms</button
+          ><button aria-pressed="false" data-view="explore">
+            Explore scenes
+          </button>
+          <button aria-pressed="false" data-view="case">What if…?</button>
+          <button aria-pressed="false" data-view="check">
+            Check understanding
+          </button>
+        </div>
+        <div id="compare">
+          <h2>Describe an abdominal section from the front</h2>
+          <div id="challenge">
+            <img id="scene" src="media/cover.jpg" alt="" />
+            <div>
+              <p class="eyebrow" id="step"></p>
+              <h3 tabindex="-1" id="prompt"></h3>
+              <div
+                class="row"
+                id="choices"
+                role="group"
+                aria-labelledby="prompt"
+              ></div>
+              <p id="hint" role="status"></p>
+              <div class="row">
+                <button id="advance" class="primary" hidden>Next step</button
+                ><button id="replay">Review the scene</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="match" hidden>
+          <div class="row">
+            <h2 class="grow">Match each clue to a term</h2>
+            <button id="shuffle">Shuffle and restart</button>
+          </div>
+          <p id="counter" class="eyebrow"></p>
+          <h3 id="clue" tabindex="-1"></h3>
+          <div
+            class="row"
+            role="group"
+            aria-labelledby="clue"
+            id="answers"
+          ></div>
+          <p id="matchStatus" role="status"></p>
+          <div class="row">
+            <button id="more" class="primary" hidden>Next term</button
+            ><button id="watchMatch" hidden>Review the scene</button>
+          </div>
+        </div>
+        <div id="explore" class="pane" hidden>
+          <div>
+            <h2>Explore the 3D models</h2>
+            <p class="muted">Select a scene for a description and a replay link.</p>
+            <div id="structures" class="row"></div>
+            <div id="structureText" aria-live="polite"></div>
+          </div>
+          <div id="map">
+            <img id="anatomy" src="media/cover.jpg" alt="" />
+            
+          </div>
+        </div>
+        <div id="case" class="pane" hidden>
+          <div>
+            <h2>Predict the outcome</h2>
+            <label for="condition">Choose a scenario</label>
+            <select id="condition">
+              <option>The subject turns around</option><option>A tube is sliced at an angle</option><option>The map changes from four to nine</option></select>
+            <p class="eyebrow">Starting point</p>
+            <p id="normal"></p>
+            <button class="review">Review the scene</button>
+          </div>
+          <div>
+            <h3 id="changed"></h3>
+            <p id="result" aria-live="polite"></p>
+            <audio
+              id="explain"
+              preload="none"
+              controls
+              aria-label="Condition explanation"
+            ></audio>
+            <p class="muted">Kokoro · af_heart · US English</p>
+          </div>
+        </div>
+        <div id="check" hidden>
+          <div class="row">
+            <h2 class="grow">Practice</h2>
+            <button id="reset">Start over</button>
+          </div>
+          <div id="practice"></div>
+          <p id="feedback" role="status"></p>
+          <div class="row">
+            <button class="primary" id="submit">Check answer</button
+            ><button id="revisit" hidden>Review the scene</button>
+          </div>
+        </div>
+      </section>
+      <details><summary>Study guide · 29 terms</summary><dl class="functions"><dt>Anatomical position</dt><dd>Upright reference posture with eyes and palms forward. Sides are always named from the subject’s perspective.</dd><dt>Superior</dt><dd>Toward the head or above another structure. The chest is superior to the abdomen.</dd><dt>Inferior</dt><dd>Below another structure or toward the feet. The knee is inferior to the hip.</dd><dt>Anterior</dt><dd>Toward the front of the body. The sternum is anterior to the heart.</dd><dt>Posterior</dt><dd>Toward the back of the body. The spine lies posterior to the heart.</dd><dt>Medial</dt><dd>Closer to the midline. The nose is medial to the eyes.</dd><dt>Lateral</dt><dd>Farther from the midline. The ears are lateral to the nose.</dd><dt>Proximal</dt><dd>Closer to a limb’s attachment. The elbow is proximal to the wrist.</dd><dt>Distal</dt><dd>Farther from a limb’s attachment. The fingers are distal to the wrist.</dd><dt>Superficial</dt><dd>Closer to the body surface. Skin is superficial to muscle.</dd><dt>Deep</dt><dd>Farther from the surface. Muscle is deep to skin.</dd><dt>Ipsilateral</dt><dd>On the same side of the body. The left wrist and left ankle are ipsilateral.</dd><dt>Contralateral</dt><dd>On opposite sides of the body. The left wrist and right ankle are contralateral.</dd><dt>Antecubital</dt><dd>Front of the elbow. The olecranal region is the back of the elbow.</dd><dt>Popliteal</dt><dd>Back of the knee. The patellar region is the front.</dd><dt>Sural</dt><dd>Calf of the leg. The femoral region is the thigh.</dd><dt>Sagittal</dt><dd>Plane separating left and right portions. A midsagittal plane passes through the midline.</dd><dt>Frontal</dt><dd>Plane separating anterior and posterior portions. Also called coronal.</dd><dt>Transverse</dt><dd>Plane separating superior and inferior portions. A horizontal slice across the trunk is an example.</dd><dt>Oblique</dt><dd>Section taken at a slant. A circular tube may look oval in this view.</dd><dt>Right upper quadrant</dt><dd>Quarter containing most of the liver. It appears on the viewer’s left in a front view.</dd><dt>Right lower quadrant</dt><dd>Quarter containing the usual location of the appendix. Use the subject’s right.</dd><dt>Umbilical</dt><dd>Central region around the navel. The lumbar regions flank it.</dd><dt>Hypogastric</dt><dd>Lower middle abdominopelvic region. Also called pubic.</dd><dt>Epigastric</dt><dd>Upper middle abdominopelvic region. The hypochondriac regions flank it.</dd><dt>Dorsal cavity</dt><dd>Contains the brain and spinal cord in two continuous subdivisions. These are the cranial cavity and vertebral canal.</dd><dt>Diaphragm</dt><dd>Muscular boundary between thoracic and abdominopelvic cavities. It is also a major muscle of breathing.</dd><dt>Visceral layer</dt><dd>Serous membrane directly covering an organ. Fluid reduces friction as the layers slide.</dd><dt>Parietal layer</dt><dd>Serous membrane lining the cavity wall. The layer on the organ itself is visceral.</dd></dl></details>
+<details><summary>Sources and downloadable materials</summary><p>Course outline, sections 1.6 and 1.8. Hole’s Human Anatomy &amp; Physiology, 15th edition, Chapter 1, slides 16–21 and 29–36. Course models informed the anatomical views. The CGI uses illustrative scale, color and timing. <a href="credits.txt">Anatomy models and licenses</a>. <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology">OpenStax Anatomy and Physiology 2e, section 1.6</a>.</p>
+<p>Narrated with Kokoro’s af_heart voice in US English.</p>
+        <div class="row">
+          <a download href="media/lesson.mp4">Download MP4 (720p)</a
+          ><a download href="media/English.vtt">English captions</a
+          ><a href="transcript.txt">Descriptive transcript</a>
+        </div>
+      </details>
+    </main>
+    <footer class="lsc-credit-band">
+      <div class="wrap lsc-credit-row">
+        <div class="lsc-logo-space">
+          <img
+            src="assets/lsc-north-harris.png"
+            class="lsc-logo"
+            alt="Lone Star College-North Harris"
+          />
+        </div>
+        <img
+          class="lsc-author-photo"
+          src="assets/author-victor-garcia.png"
+          alt=""
+        />
+        <div class="lsc-credit-text">
+          <p>Created by</p>
+          <p class="lsc-credit-name">Dr. Victor Garcia Martinez, MSN-FNP, RN</p>
+          <p>Associate Professor</p>
+          <p>Lone Star College-North Harris</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <details>
+          <summary>Accessibility &amp; ADA support</summary>
+          <p>
+            This teaching resource is designed to support equitable access, with
+            WCAG 2.2 Level AA as its accessibility target. The Accessibility
+            controls let you adjust text size, spacing, contrast, link emphasis
+            and motion. You can also use your browser's zoom and assistive
+            technology.
+          </p>
+          <p>
+            If you encounter a barrier or need an alternative format, notify
+            your instructor and identify the affected page or activity. For
+            formal accommodations under the ADA or Section 504, contact
+            <a
+              href="https://www.lonestar.edu/accessibility-services-resources.htm"
+              >Lone Star College Accessibility Services and Resources</a
+            >. Accessibility preferences do not replace approved academic
+            accommodations.
+          </p>
+        </details>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div class="row">
+        <h2 id="dialogtitle" class="grow"></h2>
+        <button id="close" autofocus>Close</button>
+      </div>
+      <div id="inside"></div>
+    </dialog>
+  </body>
+</html>

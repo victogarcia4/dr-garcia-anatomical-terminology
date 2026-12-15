@@ -1,0 +1,6 @@
+numpy
+soundfile
+imageio-ffmpeg
+kokoro-onnx>=0.6.1
+pillow
+moderngl

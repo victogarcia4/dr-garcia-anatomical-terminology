@@ -1,0 +1,117 @@
+{
+  "id": 3,
+  "scenes": [
+    [
+      "Whose right is it?",
+      "Anatomical position",
+      2,
+      "Subject\u2019s right \u2022 subject\u2019s left",
+      "Face someone across a table. Their right is on your left. Whose right should you describe?",
+      "Always use the subject\u2019s side. Imagine the person standing upright, eyes forward, feet pointing forward, arms at the sides, and palms forward.",
+      "This is anatomical position. The same reference applies even when the person lies down."
+    ],
+    [
+      "Describing location",
+      "Directional terms",
+      19,
+      "Superior \u2022 inferior \u2022 medial \u2022 lateral",
+      "The head is superior to the chest. The abdomen is inferior to the chest.",
+      "The sternum lies anterior to the heart. The spine is posterior to it.",
+      "The heart lies medial to the lungs, closer to the midline. The lungs are lateral to the heart."
+    ],
+    [
+      "Along a limb",
+      "Distance and depth",
+      23,
+      "Proximal \u2022 distal \u2022 superficial \u2022 deep",
+      "The elbow is proximal to the wrist because it is closer to the limb\u2019s attachment. The fingers are distal to the wrist.",
+      "Skin lies superficial to muscle. Bone can lie deep to muscle.",
+      "Your right hand and right foot are ipsilateral. Your right hand and left foot are contralateral."
+    ],
+    [
+      "Naming regions",
+      "Axial and appendicular",
+      25,
+      "Arm \u2022 forearm \u2022 thigh \u2022 leg",
+      "The head, neck, and trunk form the axial portion. The limbs belong to the appendicular portion.",
+      "The brachial region is the arm, and the antebrachial region is the forearm. The antecubital region is the front of the elbow.",
+      "The femoral region is the thigh. Behind the knee is the popliteal region. The sural region is the calf."
+    ],
+    [
+      "Planes through the body",
+      "Sagittal and frontal planes",
+      9,
+      "Sagittal \u2192 sides \u2022 frontal \u2192 front and back",
+      "A plane is an imaginary flat surface. A section is the view or slice produced by cutting along a plane.",
+      "A sagittal plane separates right and left portions. A midsagittal plane passes through the midline. A parasagittal plane is off center.",
+      "A frontal plane, also called a coronal plane, separates anterior and posterior portions."
+    ],
+    [
+      "Reading a slice",
+      "Transverse and oblique sections",
+      16,
+      "Cross section \u2022 longitudinal \u2022 oblique",
+      "A transverse plane divides the body into superior and inferior portions. Watch it pass through the chest.",
+      "For a tube, describe the cut relative to its long axis. A cross section cuts straight across, while a longitudinal section runs along the axis.",
+      "An oblique section cuts at a slant. The same round tube can appear oval in an oblique section."
+    ],
+    [
+      "Four quadrants",
+      "Abdominopelvic map",
+      20,
+      "Right and left from the subject\u2019s view",
+      "Imagine a vertical midline and a horizontal line through the navel. They define four abdominopelvic quadrants.",
+      "Most of the liver is in the right upper quadrant. The stomach lies mainly in the left upper quadrant.",
+      "The appendix usually lies in the right lower quadrant. Part of the sigmoid colon lies in the left lower quadrant."
+    ],
+    [
+      "Nine regions",
+      "A more precise map",
+      1,
+      "Two vertical and two horizontal lines",
+      "Read from the subject\u2019s right to left. The top row contains the right hypochondriac, epigastric, and left hypochondriac regions.",
+      "The right and left lumbar regions flank the umbilical region in the middle row.",
+      "Below, the hypogastric region lies between the right and left iliac regions. Another name for the iliac regions is inguinal."
+    ],
+    [
+      "Body cavities",
+      "Dorsal and ventral divisions",
+      4,
+      "Cranial \u2022 vertebral \u2022 thoracic \u2022 abdominopelvic",
+      "The dorsal cavity includes the cranial cavity for the brain and the vertebral canal for the spinal cord.",
+      "On the ventral side, the diaphragm separates the thoracic cavity from the abdominopelvic cavity. The abdominal and pelvic portions are continuous.",
+      "In the thorax, the mediastinum lies between the lungs and contains the heart. Smaller head cavities include the oral, nasal, orbital, and middle ear cavities."
+    ],
+    [
+      "Slippery surfaces",
+      "Serous membranes",
+      2,
+      "Parietal layer \u2022 fluid \u2022 visceral layer",
+      "Imagine pushing a fist into a soft balloon without breaking it. The layer touching the fist corresponds to a visceral layer on an organ.",
+      "The parietal layer lines the cavity wall. A thin film of serous fluid between the layers reduces friction during movement.",
+      "Pleura surrounds each lung. Serous pericardium surrounds the heart. Peritoneum covers many abdominal organs and lines the cavity wall."
+    ]
+  ],
+  "cases": [
+    [
+      0,
+      "The subject turns around",
+      "In a front view, the subject\u2019s right appears on your left.",
+      "From behind, your right lines up with the subject\u2019s right. The name of the side stays the same when your viewpoint changes."
+    ],
+    [
+      5,
+      "A tube is sliced at an angle",
+      "A perpendicular cut through a round tube gives a circle.",
+      "The slanted cut gives an oval profile. An oblique view can change the apparent shape of the same structure."
+    ],
+    [
+      7,
+      "The map changes from four to nine",
+      "The navel is the intersection of the quadrant lines.",
+      "On the nine region map, the navel lies in the central umbilical region. The anatomic landmark stays fixed while the boundaries change."
+    ]
+  ],
+  "title": "Anatomical Terminology",
+  "short": "Anatomical Terminology"
+}

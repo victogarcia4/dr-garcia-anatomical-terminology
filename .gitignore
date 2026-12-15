@@ -1,0 +1,8 @@
+Video/
+.netlify/
+production/cache/
+production/node_modules/
+production/parts/
+__pycache__/
+*.zip
+.ruff_cache/
